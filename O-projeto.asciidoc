@@ -1,1 +1,12 @@
 Como desafio no proposto na cadeira de paradigmas da programação de sugerir melhorias para uma linguagem de programação.
+Nós decidimos em aprimorar a linguagem PHP, apesar de ser uma linguagem difundida ela possui múltiplos pontos que causam problemas durante seu desenvolvimento e são ótimos candidatos a melhoria.
+
+Sendo eles:
+* Tipagem: 
+         Adicionando tipagem o PHP possuirá menor chance de erro, tendo um desenvolvimento facilitado. Além disso a lógica de programação melhoria, pois seria possível expressar as regras de negócio de forma clara e concisa.
+
+* Estruturação de Dados: 
+         Adicionar tipos primitivos mais amplos e aumentar a coleção de dados pré-definidos.
+
+* Tornar a linguagem mais agradável:
+         Para facilitar a criação do ambiente e aprendizado da linguagem.
