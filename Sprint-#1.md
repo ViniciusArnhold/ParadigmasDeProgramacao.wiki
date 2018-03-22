@@ -1,16 +1,12 @@
-Como proposta no sprint #1
+## Proposta
 
-1) Definição dos grupos	de trabalho e participantes
+_1) Definição dos grupos de trabalho e participantes_
 
-2) Brainstorming:	
-a. o que poderia ser melhor em algumas linguagens/framework ou o que falta?
-b. Vamos criar ou melhorar?
+_2) Brainstorming:_
 
-3) Poste no fórum do trabalho do GA:	
+   **a.** o que poderia ser melhor em algumas linguagens/framework ou o que falta?
 
-a. no título indiquem um nome para o grupo/projeto e;
-
-b. na descrição do post: o nome dos participantes do grupo e o resultado do brainstorming;
+   **b.** Vamos criar ou melhorar?
 
 ## Definições
 
