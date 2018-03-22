@@ -1,0 +1,1 @@
+Como desafio no proposto na cadeira de paradigmas da programação de sugerir melhorias para uma linguagem de programação.
