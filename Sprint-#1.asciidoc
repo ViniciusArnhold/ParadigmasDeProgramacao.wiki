@@ -1,9 +1,11 @@
 Como proposta no sprint #1
 
 1) Definição dos grupos	de trabalho e participantes
+
 2) Brainstorming:	
 a. o que poderia ser melhor em algumas linguagens/framework ou o que falta?
 b. Vamos criar ou melhorar?
+
 3) Poste no fórum do trabalho do GA:	
 a. no título indiquem um nome para o grupo/projeto e;
 b. na descrição do post: o nome dos participantes do grupo e o resultado do brainstorming;
