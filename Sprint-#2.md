@@ -19,3 +19,5 @@ d. Identifiquem	qual é o método	de implementação da linguagem e justifiquem 
 e. Identifiquem	como é o ambiente de programação;
 
 **7)** Disponibilizem as informações no conteúdo digital
+
+## Definições
