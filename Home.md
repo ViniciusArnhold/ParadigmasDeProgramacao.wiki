@@ -1,1 +1,1 @@
-Welcome to the ParadigmasDeProgramacao wiki!
+Wiki para expor a documentação, objetivos e motivações do projeto de melhorias no php.
