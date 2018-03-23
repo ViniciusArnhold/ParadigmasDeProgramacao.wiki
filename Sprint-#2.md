@@ -8,11 +8,11 @@
 
 **4.** _Para os grupos que vão MELHORAR uma linguagem:_
 
-   a. Identifiquem qual é o domínio da linguagem
+a. Identifiquem qual é o domínio da linguagem
 
-   b. Com base nos	critérios de avaliação das linguagens,identifiquem quais aspectos importantes da linguagem considera. Indique também possíveis trade-offs da linguagem;
+b. Com base nos	critérios de avaliação das linguagens,identifiquem quais aspectos importantes da linguagem considera. Indique também possíveis trade-offs da linguagem;
 
-   c. Identifiquem	qual é a influência do projeto	da linguagem;
+c. Identifiquem	qual é a influência do projeto	da linguagem;
 
 d. Identifiquem	qual é o método	de implementação da linguagem e justifiquem o por que;
 
@@ -23,6 +23,12 @@ e. Identifiquem	como é o ambiente de programação;
 ## Definições
 
 ### 4a
+
+***
+
+Php é uma linguagem de domínio WEB,de scripting com conceitos de orientação a objetos.
+
+### 4b
 
 ***
 
@@ -54,7 +60,20 @@ Sendo o PHP uma linguagem para web sua portabilidade é quase total, não sendo 
 
 De acordo com os tópicos a cima é possível identificar pontos onde o PHP trocou a confiabilidade e legibilidade por uma maior facilidade de escrita. Pois a tipagem de variáveis e estruturas de dados acabou sendo deixada de lado para uma maior agilidade no desenvolvimento inicial, porem acaba prejudicando no momento da manutenção, leitura e confiabilidade do código já que é mais custoso para identificar cada informação, principalmente quando o código se torna extenso e complexo.
 
-### 4a
+### 4c
+
+***
+
+A proposta de modificações apresentada no projeto, tem forte inspiração em linguagens como python e java, que possuem sintaxe legível e amigável, diversos tipos de dados, conversões de tipos e tratamentos de erros, além das estruturas de dados diversas.
+Essas questões tornariam o PHP uma linguagem de programação muito mais atraente para novatos e até mesmo para programadores experientes, proporcionando uma maior curva de aprendizado e facilitando as boas práticas.
+
+### 4d
+
+***
+
+O PHP é uma linguagem de Script interpretada pelo domínio WEB, ou seja pela servidor, diferente de outras linguagens como JavaScript que é transmite as informações junto com o HTML para o browser. No caso do PHP o código é interpretado pelo servidor, gera os resultados e após envia o HTML com estes resultados para o cliente, impedindo o acesso ao código fonte para aumentar a segurança.
+
+### 4e
 
 ***
 
