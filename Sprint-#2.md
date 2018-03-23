@@ -54,7 +54,9 @@ Sendo o PHP uma linguagem para web sua portabilidade é quase total, não sendo 
 
 De acordo com os tópicos a cima é possível identificar pontos onde o PHP trocou a confiabilidade e legibilidade por uma maior facilidade de escrita. Pois a tipagem de variáveis e estruturas de dados acabou sendo deixada de lado para uma maior agilidade no desenvolvimento inicial, porem acaba prejudicando no momento da manutenção, leitura e confiabilidade do código já que é mais custoso para identificar cada informação, principalmente quando o código se torna extenso e complexo.
 
-## 4e
+### 4a
+
+***
 
 O ambiente de programação para php pode ser visto de maneira estranha por não precisar de apenas de si mesma ou de uma IDE para ser utilizado. Porém existem diversas opções de pacotes que compactam todas as necessidades para começar a trabalhar nessa linguagem, como AMP (Apache, MySQL, PHP) ou XAMPP(Apache, MySQLDB, PHP, Perl). A maioria das opções é gratuita e com uma comunidade ativa tanto para atualizações quanto para montar documentação e responder dúvidas.
 
