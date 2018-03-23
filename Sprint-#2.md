@@ -26,7 +26,7 @@ e. Identifiquem	como é o ambiente de programação;
 
 ***
 
-Php é uma linguagem de domínio WEB,de scripting com conceitos de orientação a objetos.
+Php é uma linguagem de de scripting com domínio WEB e com conceitos de orientação a objetos.
 
 ### 4b
 
