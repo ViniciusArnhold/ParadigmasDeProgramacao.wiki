@@ -7,16 +7,17 @@ O PHP utiliza um https://en.wikipedia.org/wiki/Garbage_collection_(computer_scie
 === Implementação
 O GC do PHP é implementado através de https://en.wikipedia.org/wiki/Reference_counting[Reference Counting], sendo que o GC é responsavel por manejar a quantidade de referencias que um objeto possui para que este seja desalocado quando nenhuma referência a ele exista.
 
-=== Comparação a outras Linguagens
-. Comparação
-|===
-|Linguagem |Estilo de Gerenciamento de Memória |Observações
-| | | 
-| | | 
-| | | 
-| | | 
-| | | 
-|===
+=== Prós e Contras
+Sobre a utilizacão de um GC é possivel observar dois lados em seu uso, por um lado ele permite que o gerenciamento de memória seja automatico,
+evitando erros basicos, diminuindo a quantidade de código e permitindo que o desenvolvedor se preocupe apenas com o dominio da sua aplicacão.
+
+Por outro lado, a utilizacão de um GC possui um Overhead^https://en.wikipedia.org/wiki/Overhead_(computing)[2]^ durante a execucão da
+aplicacão e também exige que em certos momentos a aplicacão tenha sua execucao interrompida para que ele possa remover os objetos cujo ele considera lixo, 
+assim impedindo que a aplicacão continue seu processamento até que a coleta termine, assim se tornando uma escolha impossivel para aplicacão que necessitam de
+um ambiente de execucão deterministico.
+
+Caso se opte por utilizar um GC também é importante que uma estragéia de coleta seja escolhida pois esta determinará alguns tradeoffs de sua implementacão, 
+como: overhead, tempo de coleta e dificuldade de implementacão.
 
 //Fim da pagina
 ---
