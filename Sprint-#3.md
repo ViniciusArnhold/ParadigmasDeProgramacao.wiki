@@ -10,3 +10,8 @@
 ***
 
 ## Definições
+
+***
+### 2. BNF
+<while_stmt> ::= while (<logic_expr>): <stmt> endwhile;
+***
