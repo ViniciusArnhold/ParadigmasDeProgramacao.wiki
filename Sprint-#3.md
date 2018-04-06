@@ -13,7 +13,7 @@
 
 ***
 ### 2. 
-**BNF:** <while_stmt> ::= while (<logic_expr>): <stmt> endwhile;
+**BNF:** <while_stmt> ::= while (<logic_expr>): < stmt > endwhile;
 
 **EBNF** : "switch" "(" expr ")" switch_case_list
 
