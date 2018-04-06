@@ -42,8 +42,13 @@ $class->fazAlgumaCoisa(['1'], 'param2');
 Output: PHP Warning:  Illegal offset type in isset or empty in /arquivo.php on line 13
 Matou alguem.
 
-Como pode ser visto no código acima o parâmetro enviado na chamada do método "fazAlgumaCoisa" não foi do tipo esperado, e assim fez com que o resultado não fosse o esperado.
-
+Como pode ser visto no código acima o parâmetro enviado na chamada do método "fazAlgumaCoisa" não foi do tipo esperado, e assim fez com que o resultado não fosse o esperado. Para que o erro não acontecesse deveria ser adicionada um código de verificação antes da chamada como por exemplo:
+```php
+$var = [1];
+if (!is_array($var)) {
+    $class->fazAlgumaCoisa($var, 'param2');
+}
+```
 ***
 ### 2. 
 **BNF:** <while_stmt> ::= while (<logic_expr>): < stmt > endwhile;
