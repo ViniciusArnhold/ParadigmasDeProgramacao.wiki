@@ -13,7 +13,11 @@
 
 ### 1.
 
-class MyAwesomeClass
+No php os parâmetros são dinâmicos de forma que uma função não exige que seja de um tipo especificado(int, bool, string...). Isso pode ser considerado uma coisa boa em muitos casos, no entanto isso pode acabar causando erros quando o programador não tem pleno conhecimento da linguagem.
+Um caso comum de acontecer é quando um parâmetro de uma função é esperado que seja de um tipo e por falta de tratamento no código o tipo do parâmetro recebido é outro, assim causando resultados inesperados.
+
+```php
+class MinhaFantasticaClasse
 {
     protected $array = [
         '1' => 'número 1',
@@ -21,21 +25,24 @@ class MyAwesomeClass
         '3' => 'número 3',
     ];
 
-    public function doSomething($param1, $param2)
+    public function fazAlgumaCoisa($param1, $param2)
     {
+        // Verifica se existe o elemento no array com índice igual ao $param1
         if (isset($this->array[$param1])) {
-            echo 'Encontrou:'.$array[$param1];
+            echo 'Salvou alguem.';
         } else {
-            echo 'Não encontrou o:'.$param2;
+            echo 'Matou alguem.';
         }
     }
 }
 
-$class = new MyAwesomeClass();
-$class->doSomething(['1'], 'param2');
+$class = new MinhaFantasticaClasse();
+$class->fazAlgumaCoisa(['1'], 'param2');
+```
+Output: PHP Warning:  Illegal offset type in isset or empty in /arquivo.php on line 13
+Matou alguem.
 
-Output: PHP Warning:  Illegal offset type in isset or empty in /home/felipe/htdocs/felipe/oi.php on line 13
-Não encontrou o:param2
+Como pode ser visto no código acima o parâmetro enviado na chamada do método "fazAlgumaCoisa" não foi do tipo esperado, e assim fez com que o resultado não fosse o esperado.
 
 ***
 ### 2. 
