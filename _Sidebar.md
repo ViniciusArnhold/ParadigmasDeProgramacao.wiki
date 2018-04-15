@@ -1,6 +1,8 @@
   * [Home](./Home)
   * [O Projeto](./O-Projeto)
   * [Sprint #1](./Sprint-%231)
+    * [Definições do trabalho](./Definições-do-trabalho)
+    * [Sugestões de melhorias](./Sugestões-de-melhorias)
   * [Sprint #2](./Sprint-%232)
   * [Sprint #3](./Sprint-%233)
     * [Gerenciamento de Memória](./Gerenciamento-de-Memória)
