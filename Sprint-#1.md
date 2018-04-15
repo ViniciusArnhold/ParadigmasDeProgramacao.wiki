@@ -1,9 +1,9 @@
 ## Proposta
 
-_1) Definição dos grupos de trabalho e participantes_
+_**1)** Definição dos grupos de trabalho e participantes_
 
-_2) Brainstorming:_
+_**2)** Brainstorming:_
 
-   **a.** o que poderia ser melhor em algumas linguagens/framework ou o que falta?
+   **a.** _o que poderia ser melhor em algumas linguagens/framework ou o que falta?_
 
-   **b.** Vamos criar ou melhorar?
+   **b.** _Vamos criar ou melhorar?_
