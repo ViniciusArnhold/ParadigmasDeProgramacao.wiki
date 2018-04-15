@@ -1,13 +1,11 @@
-= Gerenciamento de memória do PHP.
-
-== GC
+### GC
 O PHP utiliza um https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)[Garbage Collector] para controle de alocações de memória assim permitindo que o desenvolvendor não se preocupe com alocação e desalocação de memória em seu código, levando a um código mais simples e mais seguro^https://en.wikipedia.org/wiki/Memory_leak[1]^.
 
 
-=== Implementação
+### Implementação
 O GC do PHP é implementado através de https://en.wikipedia.org/wiki/Reference_counting[Reference Counting], sendo que o GC é responsavel por manejar a quantidade de referencias que um objeto possui para que este seja desalocado quando nenhuma referência a ele exista.
 
-=== Prós e Contras
+### Prós e Contras
 Sobre a utilizacão de um GC é possivel observar dois lados em seu uso, por um lado ele permite que o gerenciamento de memória seja automatico,
 evitando erros basicos, diminuindo a quantidade de código e permitindo que o desenvolvedor se preocupe apenas com o dominio da sua aplicacão.
 
