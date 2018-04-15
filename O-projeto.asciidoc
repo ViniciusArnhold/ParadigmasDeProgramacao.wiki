@@ -1,1 +1,3 @@
-Como desafio no proposto na cadeira de paradigmas da programação de sugerir melhorias para uma linguagem de programação. Ele será dividido em sprints para melhor organização e desenvolvimento.
+Como desafio proposto na cadeira de paradigmas da programação de sugerir melhorias para uma linguagem de programação, o grupo decidiu que a linguagem PHP seria a melhor escolha devido a documentação bem estrutura e afinidade de alguns membros com sua estruturação.
+
+As tarefas serão divididas em sprints para melhor organização e desenvolvimento.
