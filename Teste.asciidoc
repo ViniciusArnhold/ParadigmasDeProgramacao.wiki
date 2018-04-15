@@ -1,3 +1,12 @@
+1. Identifiquem qual é o domínio da linguagem
+
+2. Com base nos critérios de avaliação das linguagens,identifiquem quais aspectos importantes da linguagem considera. Indique também possíveis trade-offs da linguagem;
+
+3. Identifiquem qual é a influência do projeto da linguagem;
+
+4. Identifiquem qual é o método de implementação da linguagem e justifiquem o por que;
+
+5. Identifiquem como é o ambiente de programação;
 
 ### 1
 
