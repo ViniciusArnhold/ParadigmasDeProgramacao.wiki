@@ -1,0 +1,3 @@
+A proposta de modificações apresentada no projeto, tem forte inspiração em linguagens como python e java, que possuem sintaxe legível e amigável, diversos tipos de dados, conversões de tipos e tratamentos de erros, além das estruturas de dados diversas.
+
+Essas questões tornariam o PHP uma linguagem de programação muito mais atraente para novatos e até mesmo para programadores experientes, proporcionando uma maior curva de aprendizado e facilitando as boas práticas.
