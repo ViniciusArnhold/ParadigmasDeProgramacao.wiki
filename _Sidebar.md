@@ -1,5 +1,4 @@
   * [Home](./Home)
-  * [O Projeto](./O-Projeto)
   * [Sprint #1](./Sprint-%231)
     * [Definições do trabalho](./Definições-do-trabalho)
     * [Sugestões de melhorias](./Sugestões-de-melhorias)
