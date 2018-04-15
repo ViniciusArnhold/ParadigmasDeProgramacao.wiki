@@ -1,4 +1,4 @@
-## Definições
+## Proposta
 
 **1.** _Avaliem 5 regras semânticas da linguagem com base critérios de avaliação das linguagens._
 
