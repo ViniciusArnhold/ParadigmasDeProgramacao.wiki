@@ -15,4 +15,7 @@ Dois tipos especiais:
 * resource;
 * NULL;
 
+
+***
+
 Esse numero de dados é, de um ponto de vista, reduzido porém gera facilita no entendimento do código e abrange a maioria das funcionalidade com um bom desempenho. 
