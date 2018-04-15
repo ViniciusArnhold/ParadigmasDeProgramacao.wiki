@@ -4,4 +4,4 @@
 
 **2.** _Elaborem a representação em BNF ou EBNF de uma estrutura da linguagem;_
 
-**3.** _Identifiquem	como é o gerenciamento da memória da linguagem e descrevam as vantagens e desvantagens.	_
+**3.** _Identifiquem	como é o gerenciamento da memória da linguagem e descrevam as vantagens e desvantagens._
