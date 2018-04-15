@@ -1,0 +1,1 @@
+Os participantes serão os criadores de conteúdo desse git. No brainstorm realizado em aula nós decidimos em aprimorar a linguagem PHP, apesar de ser uma linguagem difundida ela possui múltiplos pontos que causam problemas durante seu desenvolvimento e são ótimos candidatos a melhoria.
