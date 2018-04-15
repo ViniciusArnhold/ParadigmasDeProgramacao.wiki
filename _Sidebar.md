@@ -10,7 +10,7 @@
     * [Método de implementação](./Método-de-implementação)
     * [Ambiente de programação](./Ambiente-de-programação)
   * [Sprint #3](./Sprint-%233)
-    * [Codigos de avaliação](./Codigos-de-avaliação)
+    * [Códigos de avaliação](./Codigos-de-avaliação)
     * [Gerenciamento de Memória](./Gerenciamento-de-Memória)
     * [BNF e EBNF](./BNF-e-EBNF)
   * [Sprint #4](./Sprint-%234)
