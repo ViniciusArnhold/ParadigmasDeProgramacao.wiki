@@ -19,3 +19,5 @@ Dois tipos especiais:
 ***
 
 Esse numero de dados é, de um ponto de vista, reduzido porém gera facilita no entendimento do código e abrange a maioria das funcionalidade com um bom desempenho. 
+
+Um das sugestões iniciais do grupo é adicionar tipos compostos com listas e pilhas para incorporar melhorar o tratamento de dados específicos.
