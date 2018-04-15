@@ -1,0 +1,1 @@
+Php é uma linguagem de scripting com domínio WEB e com conceitos de orientação a objetos.
