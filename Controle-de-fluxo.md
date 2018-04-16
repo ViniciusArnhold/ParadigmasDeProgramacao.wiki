@@ -4,38 +4,38 @@ A ordem na execução de um programa é fundamental, pois determina o que será 
 
 Foram identificadas os seguintes controles no PHP juntamente com exemplos da sua utilização:
 
-## Fluxo de Seleção:
+### Fluxo de Seleção
 
-IF/ELSE -
+#### IF/ELSE
 
+```php
 if ($a > $b) {
 echo "a is bigger than b";
-} elseif ($a == $b) {
+} 
+elseif ($a == $b) {
 echo "a is equal to b";
-} else {
+} 
+else {
 echo "a is smaller than b";
 }
+```
 
-SWITCH CASE -
+#### SWITCH CASE
 
-`switch ($i) {`
+```php
+switch ($i) {
+case 0:
+echo "i equals 0";
+break;
 
-`case 0:`
+case 1:
+echo "i equals 1";
+break;
 
-`echo "i equals 0";`
+case 2:
+echo "i equals 2";
+break;
+}
+```
 
-`break;`
-
-`case 1:`
-
-`echo "i equals 1";`
-
-`break;`
-
-`case 2:`
-
-`echo "i equals 2";`
-
-`break;`
-
-`}`
+### Fluxo de Iteração
