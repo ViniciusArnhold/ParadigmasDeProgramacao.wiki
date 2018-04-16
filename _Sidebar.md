@@ -18,3 +18,4 @@
     * [Vinculação dos tipos de dados](./Vinculação-dos-tipos-de-dados)
     * [Compatibilidade e conversão](./Compatibilidade-e-conversão)
     * [Revisão e avaliação](./Revisão-e-avaliação)
+  * [Sprint #5](./Sprint-%235)
