@@ -1,0 +1,7 @@
+## Definições
+
+1. Identifique as categorias de	controle de fluxo de controle utilizados na linguagem e	apresente exemplos.
+
+2. Identifique quais as formas de abstração de controle e abstração de dados utilizados	na linguagem e apresente exemplos.
+
+3. Identifiquem	qual o paradigma da linguagem (algumas linguagens são multi-paradigma);
