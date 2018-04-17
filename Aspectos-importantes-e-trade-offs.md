@@ -4,7 +4,7 @@ Os seguintes critérios medem o quanto a linguagem PHP pode ser efetiva: Legibil
 
 ### Legibilidade 
 
-Um dos principais motivos de melhorar a linguagem é a legibilidade que ela apresenta, onde mesmo estando próxima a linguagem natural apresenta algumas deficiências em relação a tipagem, de forma que as variáveis não são declaradas com o seu tipo, e sim entendidas pelo compilador a partir do momento que recebem um valor, prejudicando assim o desenvolvedor no momento da leitura do código que precisa perder tempo tentando identificar o seu tipo caso sua IDE não o faça.
+Um dos principais motivos de melhorar a linguagem é a legibilidade que ela apresenta, onde mesmo estando próxima a linguagem natural apresenta algumas características em relação a tipagem, de forma que as variáveis não são declaradas com o seu tipo, e sim entendidas pelo compilador a partir do momento que recebem um valor, podendo prejudicar ou ajudar o desenvolvedor no momento da leitura do código, já que por um lado não necessitar declarar o tipo da variável pode representar um código mais limpo, por outro lado, caso o desenvolvedor não possua uma ferramenta adequada para monitorar em tempo de codificação o tipo da variável irá fazer com que ele perca tempo desvendando manualmente tal informação.
 
 ### Facilidade de escrita
 
@@ -24,4 +24,4 @@ Sendo o PHP uma linguagem para web e não sendo proprietária, sua portabilidade
 
 ### Trade-Offs
 
-De acordo com os tópicos a cima é possível identificar pontos onde o PHP trocou a confiabilidade, desempenho e legibilidade por uma maior facilidade de escrita. Pois a tipagem de variáveis e estruturas de dados acabou sendo deixada de lado para uma maior agilidade no desenvolvimento inicial, porem acaba prejudicando no momento da manutenção, leitura e confiabilidade do código já que é mais custoso para identificar cada informação, principalmente quando o código se torna extenso e complexo.
+De acordo com os tópicos a cima é possível identificar pontos onde o PHP trocou a confiabilidade, desempenho e legibilidade por uma maior facilidade e agilidade de escrita. Ao deixar de lado tipagem de variáveis faz-se com que o desenvolvedor consiga ter maior foco em questões de semântica ao invés de sintaxe, criando assim a lógica de forma mais rápida e dinâmica, porem a confiabilidade do código que é escrito pode se tornar um problema já que o compilador que ficará a cargo de delegar o tipo das variáveis caso o desenvolvedor não tome parte disso com conversões explicitas, tornando também o software mais custoso em relação a desempenho e alocação de memória, já que o compilador poderá alocar mais memória que o necessário para determinado tipos de dados pois o mesmo não tem como saber o que será necessário no futuro.
