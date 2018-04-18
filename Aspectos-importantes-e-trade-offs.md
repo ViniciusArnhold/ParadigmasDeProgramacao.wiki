@@ -8,7 +8,7 @@ Um dos principais motivos de melhorar a linguagem é a legibilidade que ela apre
 
 ### Facilidade de escrita
 
-O PHP sendo uma linguagem de alto nível e próxima da linguagem natural é relativamente simples em sua escrita, seguindo os conceitos de padrões de sintaxe e semântica de muitas outras linguagens muito populares que apresentam início e fim de funções, variáveis, classes e etc. de forma clara. A facilidade também está presente em declarações suprimidas de tipos de variáveis e estruturas de dados que não são necessárias agilizando assim no momento do primeiro desenvolvimento.
+O PHP sendo uma linguagem de alto nível e próxima da linguagem natural é relativamente simples em sua escrita, seguindo os conceitos de padrões de sintaxe e semântica de muitas outras linguagens muito populares que apresentam início e fim de funções, variáveis e classes de forma clara. A facilidade também está presente em declarações suprimidas de tipos de variáveis e estruturas de dados que não são necessárias agilizando assim no momento do primeiro desenvolvimento.
 
 ### Confiabilidade
 
