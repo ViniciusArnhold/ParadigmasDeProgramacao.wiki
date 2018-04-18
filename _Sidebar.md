@@ -17,7 +17,6 @@
     * [Tipos de dados](./Tipos-de-dados)
     * [Vinculação dos tipos de dados](./Vinculação-dos-tipos-de-dados)
     * [Compatibilidade e conversão](./Compatibilidade-e-conversão)
-    * [Revisão e avaliação](./Revisão-e-avaliação)
   * [Sprint #5](./Sprint-%235)
       * [Controle de fluxo](./Controle-de-fluxo)
       * [Formas de abstração de controle e dados](./Formas-de-abstração-de-controle-e-dados)
