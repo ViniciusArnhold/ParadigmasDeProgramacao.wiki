@@ -2,7 +2,7 @@
 
 Abstração de dados no php é qualquer representação de dados no qual os detalhes da implementação são abstratos ou ocultos, esse processo é utilizado para esconder o modo de funcionamento de um objeto e apena exibir as informações de uma maneira compreensível.
 
-Abaixo é mostrado um exemplo de utilização em uma classe e atributos abstratos
+Abaixo é um exemplo da utilização de uma classe abstrata
 
 ```php
 <?php
