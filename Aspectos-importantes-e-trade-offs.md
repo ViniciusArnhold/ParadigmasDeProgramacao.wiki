@@ -12,7 +12,7 @@ O PHP sendo uma linguagem de alto nível e próxima da linguagem natural é rela
 
 ### Confiabilidade
 
-Em relação a confiabilidade a linguagem tem alguns problemas, principalmente relacionado a um dos motivos destacado para a sua melhoria e já comentado no tópico de legalidade, a tipagem dos dados já que o programador é quem deve garantir que o dado será armazenado de forma certa e no tipo certo, utilizando de recursos como o _CAST_, pois o compilador não ira se importar em entender se o que deve ser armazenado deve ser uma **palavra** ou um **inteiro**, por exemplo, ele apenas o armazenará da jeito mais cômodo.
+Em relação a confiabilidade a linguagem tem alguns problemas, principalmente relacionado a um dos motivos destacado para a sua melhoria e já comentado no tópico de legalidade, a tipagem dos dados já que o programador é quem deve garantir que o dado será armazenado de forma certa e no tipo certo, utilizando de recursos como o _CAST_, pois o compilador não ira se importar em entender se o que deve ser armazenado deve ser uma **palavra** ou um **inteiro**, por exemplo, ele apenas o armazenará do jeito mais cômodo.
 
 ### Custo
 
