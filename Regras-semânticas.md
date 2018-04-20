@@ -43,4 +43,4 @@
 
 * >\= - Compara se o valor do elemento da esquerda é maior ou igual ao da direita
 
-* <\= - Compara se o valor do elemento da esquerda é menor ou igual ao da direita
+* \<\= - Compara se o valor do elemento da esquerda é menor ou igual ao da direita
