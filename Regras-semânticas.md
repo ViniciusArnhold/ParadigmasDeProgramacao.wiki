@@ -10,10 +10,10 @@
 
 ### Precedência de operações: 
 
-1. Parênteses: ();
-2. Potência: **;
-3. Multiplicação e Divisão: * /;
-4. Soma e Subtração: + -;
+1. Parênteses: ()
+2. Potência: **
+3. Multiplicação e Divisão: * /
+4. Soma e Subtração: + -
 
 ### Lanço de repetição WHILE:
 
