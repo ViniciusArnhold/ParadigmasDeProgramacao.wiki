@@ -1,12 +1,12 @@
 ### Operador de incremento e decremento: 
 
-* i++ - Realiza a somar após a operação;
+* ```i++``` - Realiza a somar após a operação;
 
-* ++i - Realiza a somar antes a operação ;
+* ```++i``` - Realiza a somar antes a operação ;
 
-* i-- - Realiza a subtração após a operação;
+* ```i--``` - Realiza a subtração após a operação;
 
-* --i - Realiza a subtração antes a operação;
+* ```--i``` - Realiza a subtração antes a operação;
 
 ### Precedência de operações: 
 
@@ -17,17 +17,13 @@
 
 ### Lanço de repetição WHILE:
 
-WHILE:
+```do{} while()``` - Faz algo e valida se a condição é atendida para a proxima repetição
 
-```do{} while ()``` - Faz algo e valida se a condição é atendida para a proxima repetição
+```while() {}``` - Valida se a condição é atendida e após realiza a repetição
 
-while () - Valida se a condição é atendida e após realiza a repetição
+### Condição IF:
 
-CONDIÇÃO:
+```if (): else: endif``` - Caso a condição seja atendida (if) realizar a operação de uma forma, se não realize de outra forma (else)
 
-IF
-
-if (): else: endif - Caso a condição seja atendida (if) realizar a operação de uma forma, se não realize de outra forma (else)
-
-() ? : ; - Caso a condição seja atendida realize a primera opção, se não realize a segunda
+```() ? : ;``` - Caso a condição seja atendida realize a primera opção, se não realize a segunda
 
