@@ -19,5 +19,6 @@ CONDIÇÃO:
 IF
 
 if (): else: endif - Caso a condição seja atendida (if) realizar a operação de uma forma, se não realize de outra forma (else)
+
 () ? : ; - Caso a condição seja atendida realize a primera opção, se não realize a segunda
 
