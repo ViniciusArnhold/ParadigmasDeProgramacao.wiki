@@ -41,6 +41,18 @@ Resultado do exemplo acima:
 
 `Mrs. Pacwoman`
 
+### Abstração de controle
+
+A abstração de controle no php segue a mesma linha de outras linguagens, de alto nível, associadas ao paradigma imperativo, se aproximando ainda mais da linguagem natural através da orientação a objeto. Outro fator que chama atenção é a generalização do tipo de suas variáveis.
+
+Um exemplo simples é a associação de um valor a uma incógnita e sua subsequente utilização em uma função de forma simples e intuitiva devido as abstrações realizadas nos comandos e 
+```php
+<php
+$a = 7;
+$b = ($a + 7)*3;
+echo $b;
+?>
+```
 ### Referências
 
 http://php.net/manual/pt_BR/language.oop5.abstract.php
