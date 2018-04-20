@@ -2,4 +2,5 @@ O PHP não obriga (ou suporta) a definição de tipo explícita na declaração 
 
 Um exemplo da conversão automática do PHP é o operador de adição '+'. Se qualquer um dos operandos for float, todos os operadores serão avaliados como float, e o resultado será um float. De outra forma, se os operadores forem interpretados como integers, o resultado será um integer. Note que isso não muda os tipos dos operadores: apenas muda como esses operadores são avaliados e qual o tipo da expressão.
 
-Referência: http://php.net/manual/pt_BR/language.types.type-juggling.php
+### Referência
+http://php.net/manual/pt_BR/language.types.type-juggling.php
