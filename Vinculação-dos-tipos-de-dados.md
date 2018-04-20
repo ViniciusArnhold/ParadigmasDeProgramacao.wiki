@@ -1,5 +1,3 @@
-# Vinculação de Tipos no PHP
-
 A tipagem do PHP é dinâmica é fraca ou seja, a vinculação de tipos é realizada durante a execução do programa e uma mesma variável pode ter seu tipo alterado múltiplas vezes durante uma mesma execução do programa.
 
 ## Tipagem Dinâmica 
