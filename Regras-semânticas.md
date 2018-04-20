@@ -1,20 +1,25 @@
-Operador de incremento e decremento: 
+### Operador de incremento e decremento: 
 
-i++ - Realiza a somar após a operação
+* i++ - Realiza a somar após a operação;
 
-++i - Realiza a somar antes a operação 
+* ++i - Realiza a somar antes a operação ;
 
-i-- - Realiza a subtração após a operação
+* i-- - Realiza a subtração após a operação;
 
---i - Realiza a subtração antes a operação 
+* --i - Realiza a subtração antes a operação;
 
-Precedência de operações: () > ** > */2 > +/-
+### Precedência de operações: 
 
-Lanço de repetição:
+1. Parenteses: ()
+2. Potência: ** 
+3. Multiplicação e Divisão: * / 
+4. Soma e Subtração: + -
+
+### Lanço de repetição WHILE:
 
 WHILE:
 
-do{} while () - Faz algo e valida se a condição é atendida para a proxima repetição
+```do{} while ()``` - Faz algo e valida se a condição é atendida para a proxima repetição
 
 while () - Valida se a condição é atendida e após realiza a repetição
 
