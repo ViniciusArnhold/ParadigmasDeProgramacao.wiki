@@ -39,7 +39,7 @@
 
 * \> - Compara se o valor do elemento da esquerda é maior ao da direita
 
-* < - Compara se o valor do elemento da esquerda é menor ao da direita
+* \< - Compara se o valor do elemento da esquerda é menor ao da direita
 
 * >\= - Compara se o valor do elemento da esquerda é maior ou igual ao da direita
 
