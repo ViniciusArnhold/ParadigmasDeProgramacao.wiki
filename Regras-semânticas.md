@@ -27,13 +27,20 @@
 
 ```() ? : ;``` - Caso a condição seja atendida realize a primera opção, se não realize a segunda;
 
-### Compração:
+### Comparação:
 
 * == - Compara se o elemento da esquerda é igual ao da direita
+
 * === - Compara se o elemento da esquerda é igual ao da direita inclusive em seu tipo de dado armazenado
+
 * != e <> - Compara se o elemento da esquerda é diferente ao da direita
+
 * !== - Compara se o elemento da esquerda é diferente ao da direita inclusive em seu tipo de dado armazenado
+
 * > - Compara se o valor do elemento da esquerda é maior ao da direita
+
 * < - Compara se o valor do elemento da esquerda é menor ao da direita
+
 * >= - Compara se o valor do elemento da esquerda é maior ou igual ao da direita
+
 * <= - Compara se o valor do elemento da esquerda é menor ou igual ao da direita
