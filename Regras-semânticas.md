@@ -1,12 +1,12 @@
 ### Operador de incremento e decremento: 
 
-* ```i++``` - Realiza a somar após a operação;
+* ```i++``` - Realiza a soma após;
 
-* ```++i``` - Realiza a somar antes a operação ;
+* ```++i``` - Realiza a soma antes;
 
-* ```i--``` - Realiza a subtração após a operação;
+* ```i--``` - Realiza a subtração após;
 
-* ```--i``` - Realiza a subtração antes a operação;
+* ```--i``` - Realiza a subtração antes;
 
 ### Precedência de operações: 
 
