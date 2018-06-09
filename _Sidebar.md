@@ -21,3 +21,5 @@
       * [Controle de fluxo](./Controle-de-fluxo)
       * [Formas de abstração de controle e dados](./Formas-de-abstração-de-controle-e-dados)
       * [Paradigmas da linguagem](./Paradigmas-da-linguagem)
+
+   *[Desafio de Programação](./Desafio-de-Programacao)
